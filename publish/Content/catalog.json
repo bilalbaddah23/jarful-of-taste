@@ -1,0 +1,50 @@
+{
+  "brand": "Jarful of Taste",
+  "products": [
+    {
+      "title": "Cookies Choco Date (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/cookies-choco-date-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Choco-Date-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "7.00",
+      "file": "cookies-choco-date-jar-jarful-of-taste.jpg"
+    },
+    {
+      "title": "Cookies Oreo ChocoMilk (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/cookies-choco-oreo-milk-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Oreo-ChocoMilk-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "7.00",
+      "file": "cookies-choco-oreo-milk-jar-jarful-of-taste.jpg"
+    },
+    {
+      "title": "Cookies Choco Lotus Milk (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/cookies-choco-lotus-milk-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Choco-Lotus-Milk-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "7.00",
+      "file": "cookies-choco-lotus-milk-jar-jarful-of-taste.jpg"
+    },
+    {
+      "title": "Peanut Butter Lotus (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/peanut-butter-lotus-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Lotus-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "8.00",
+      "file": "peanut-butter-lotus-jar-jarful-of-taste.jpg"
+    },
+    {
+      "title": "Peanut Butter Honey (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/peanut-butter-honey-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Honey-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "11.00",
+      "file": "peanut-butter-honey-jar-jarful-of-taste.jpg"
+    },
+    {
+      "title": "Peanut Butter with Jam (Jar) \u2013 Jarful Of Taste",
+      "url": "https://madebynaturelb.com/shop/peanut-butter-jam-jar-jarful-of-taste/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Jam-Jar-Jarful-Of-Taste-scaled.jpg",
+      "price": "8.00",
+      "file": "peanut-butter-jam-jar-jarful-of-taste.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=jarful-of-taste"
+}
