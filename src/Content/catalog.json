@@ -1,50 +1,122 @@
 {
   "brand": "Jarful of Taste",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=jarful-of-taste",
+  "category": "Cookies and spreads",
+  "tagline": "One more spoonful",
+  "intro": "Choco date cookies or peanut butter with honey? Browse the jars and save a pairing for your next coffee break.",
+  "about": "Jarful of Taste offers cookies and spreads, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/cookies-choco-date-jar-jarful-of-taste.jpg",
+  "story": "/images/cookies-choco-oreo-milk-jar-jarful-of-taste.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Cookies Choco Date (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/cookies-choco-date-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Choco-Date-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "7.00",
-      "file": "cookies-choco-date-jar-jarful-of-taste.jpg"
+      "id": "cookies-choco-date-jar",
+      "name": "Cookies Choco Date (Jar)",
+      "collection": "Cookies",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cookies Choco Date (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cookies-choco-date-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cookies-choco-date-jar-jarful-of-taste/"
     },
     {
-      "title": "Cookies Oreo ChocoMilk (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/cookies-choco-oreo-milk-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Oreo-ChocoMilk-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "7.00",
-      "file": "cookies-choco-oreo-milk-jar-jarful-of-taste.jpg"
+      "id": "cookies-oreo-chocomilk-jar",
+      "name": "Cookies Oreo ChocoMilk (Jar)",
+      "collection": "Cookies",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cookies Oreo ChocoMilk (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cookies-choco-oreo-milk-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cookies-choco-oreo-milk-jar-jarful-of-taste/"
     },
     {
-      "title": "Cookies Choco Lotus Milk (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/cookies-choco-lotus-milk-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Cookies-Choco-Lotus-Milk-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "7.00",
-      "file": "cookies-choco-lotus-milk-jar-jarful-of-taste.jpg"
+      "id": "cookies-choco-lotus-milk-jar",
+      "name": "Cookies Choco Lotus Milk (Jar)",
+      "collection": "Cookies",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cookies Choco Lotus Milk (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cookies-choco-lotus-milk-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cookies-choco-lotus-milk-jar-jarful-of-taste/"
     },
     {
-      "title": "Peanut Butter Lotus (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/peanut-butter-lotus-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Lotus-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "8.00",
-      "file": "peanut-butter-lotus-jar-jarful-of-taste.jpg"
+      "id": "peanut-butter-lotus-jar",
+      "name": "Peanut Butter Lotus (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Peanut Butter Lotus (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/peanut-butter-lotus-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/peanut-butter-lotus-jar-jarful-of-taste/"
     },
     {
-      "title": "Peanut Butter Honey (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/peanut-butter-honey-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Honey-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "11.00",
-      "file": "peanut-butter-honey-jar-jarful-of-taste.jpg"
+      "id": "peanut-butter-honey-jar",
+      "name": "Peanut Butter Honey (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Peanut Butter Honey (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 11.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/peanut-butter-honey-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/peanut-butter-honey-jar-jarful-of-taste/"
     },
     {
-      "title": "Peanut Butter with Jam (Jar) \u2013 Jarful Of Taste",
-      "url": "https://madebynaturelb.com/shop/peanut-butter-jam-jar-jarful-of-taste/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/06/Peanut-Butter-Jam-Jar-Jarful-Of-Taste-scaled.jpg",
-      "price": "8.00",
-      "file": "peanut-butter-jam-jar-jarful-of-taste.jpg"
+      "id": "peanut-butter-with-jam-jar",
+      "name": "Peanut Butter with Jam (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Peanut Butter with Jam (Jar), from Jarful of Taste. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/peanut-butter-jam-jar-jarful-of-taste.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/peanut-butter-jam-jar-jarful-of-taste/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=jarful-of-taste"
+  "services": [],
+  "branches": []
 }
